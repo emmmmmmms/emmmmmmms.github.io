@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BAGGIE SOUL - Productos</title>
+  <!-- Hoja de estilos principal: contiene tipografías, colores, layout y reglas responsive. -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header>
+    <h1>BAGGIE SOUL</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="productos.html" class="activo">Productos</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="productos">
+      <h2>Nuestros productos</h2>
+      <!--
+        Contenedor de tarjetas de producto:
+        - .tarjetas: grid/flex contenedor
+        - .tarjeta: bloque individual con imagen, título y descripción
+      -->
+      <div class="tarjetas">
+        <!-- Tarjeta: Baggie Classic -->
+        <div class="tarjeta">
+          <!--
+            Imagen del producto:
+            - class .img-producto aplica tamaño fijo y object-fit: cover para recorte consistente
+            - src apunta a la carpeta proyecto_cafe/img donde están las fotos reales
+            - alt proporciona texto alternativo para accesibilidad
+          -->
+          <img class="img-producto" src="proyecto_baggie/img/BAGGIE CLASSIC.jpg" alt="Baggie Classic">
+          <h3>Baggie Classic</h3>
+          <p>Pantalón baggy de denim oscuro, con calce extra ancho y estilo urbano.</p>
+        </div>
+
+        <!-- Tarjeta: Baggie Washed -->
+        <div class="tarjeta">
+          <img class="img-producto" src="proyecto_baggie/img/BAGGIE WASHED.jpg" alt="Baggie Washed">
+          <h3>Baggie Washed</h3>
+          <p> Pantalón baggy efecto desgastado, con un tono gris lavado que aporta un estilo vintage y urbano.</p>
+        </div>
+
+        <!-- Tarjeta: Baggie Cargo -->
+        <div class="tarjeta">
+          <img class="img-producto" src="proyecto_baggie/img/BAGGIE CARGO.jpg" alt="Baggie Cargo">
+          <h3>Baggie Cargo</h3>
+          <p>Pantalón cargo baggy gris, con diseño oversize y múltiples bolsillos funcionales que realzan su estilo utilitario.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 BAGGIE SOUL | Ciudad Neon, Buenos Aires</p>
+  </footer>
+</body>
+</html>
